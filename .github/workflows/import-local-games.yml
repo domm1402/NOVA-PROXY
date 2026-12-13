@@ -129,5 +129,6 @@ jobs:
             echo "No new game files to commit."
           else
             git commit -m "Import local HTML5 game collection"
-            git push
+            git pull --rebase origin main
+            git push origin HEAD:main
           fi
