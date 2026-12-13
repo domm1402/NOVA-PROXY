@@ -29,6 +29,7 @@ jobs:
           git -C /tmp/nova-game-source checkout c97ef8bec4a4ce3154b4345a79aeda3ea2a6a465
           git clone https://github.com/mashukui/web-games.git /tmp/nova-single-file-games
           git -C /tmp/nova-single-file-games checkout b718ed3c2b92aea243023a7cd07668481584027f
+          git clone --depth 1 https://github.com/CoolDude2349/Offline-HTML-Games-Pack.git /tmp/nova-offline-pack
           python - <<'PY'
           import json, re, shutil, urllib.request
           from pathlib import Path
@@ -36,6 +37,7 @@ jobs:
           root = Path(".").resolve()
           source = Path("/tmp/nova-game-source")
           source2 = Path("/tmp/nova-single-file-games")
+          source3 = Path("/tmp/nova-offline-pack")
           allow = set(["6oct","rock-paper-scissors","sudoku","basketball","bowling","bubble-pop","buttermilk","cargo-stack","carrom","chess","circuit-bulb","colour-pour","connected","cooking","cricket-123","football","four-dots","fruit-basket","hex-puzzle","link","ludo","memory","memory-cards","number-merge","pairing","pathfinder","perfect-square","quiz","screw-master","shape-fitter","signal-circuit","slide-puzzle","snake-and-ladder","square-one","table-tennis","tic-tac-toe","tile-tap","unruly","words-of-wonder","line-trap","abhita","balance-stack","circle-path","collector","color-dash","curve-snake","dodge-master","dream-weaver","ellars","endless-runner","flappy","flip-jump","fly-monkey","forest-runner","luma-bounce","road-cross","shape-collector","sky-high","spaceman","space-waves","stick-game","tap-target","whack-a-bug","antigravity","cool-platformer"])
           registry = json.loads((source / "games/registry.json").read_text(encoding="utf-8"))
           genre_map = {
@@ -164,6 +166,36 @@ jobs:
           if license_src.is_file():
               (root / "games").mkdir(exist_ok=True)
               shutil.copy2(license_src, root / "games/IMPORTED-GAMES-MIT-LICENSE.txt")
+
+          # Import the single-file HTML games from the requested pack into NOVA itself.
+          # Skip titles suggesting gambling or weapon/violent-action themes.
+          blocked = re.compile(r"(casino|poker|blackjack|slot|roulette|betting|gambling|gun|shooter|shooting|weapon|war|kill|blood|terror)", re.I)
+          pack_dir = source3 / "offline"
+          pack_games = []
+          target_root = root / "games/offline-pack"
+          for html_path in sorted(pack_dir.rglob("*.html")):
+              rel = html_path.relative_to(pack_dir)
+              slug = re.sub(r"[^a-z0-9]+", "-", html_path.stem.lower()).strip("-")
+              if not slug or blocked.search(str(rel)):
+                  continue
+              target = target_root / rel
+              target.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copy2(html_path, target)
+              pack_games.append({
+                  "id": "offline-pack-" + slug,
+                  "name": re.sub(r"[-_]+", " ", html_path.stem).title(),
+                  "genre": "Arcade", "icon": "🌌", "tone": "purple",
+                  "desc": "Single-file HTML game hosted directly on NOVA.",
+                  "tags": ["Local HTML", "Offline pack"],
+                  "local": True, "mobile": False,
+                  "platform": "Touch support varies",
+                  "url": "./games/offline-pack/" + rel.as_posix(),
+                  "embed": "./games/offline-pack/" + rel.as_posix(),
+                  "path": "./games/offline-pack/" + rel.as_posix(),
+                  "source": "CoolDude2349/Offline-HTML-Games-Pack"
+              })
+          imported.extend(pack_games)
+          print(f"Imported {len(pack_games)} additional single-file games from Offline-HTML-Games-Pack.")
 
           (root / "games/imported-catalog.json").write_text(
               json.dumps(imported, ensure_ascii=False, indent=2) + "\n",
