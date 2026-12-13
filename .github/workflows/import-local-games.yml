@@ -60,7 +60,7 @@ jobs:
               html_path = target_dir / "index.html"
               html = html_path.read_text(encoding="utf-8")
               versions.update(re.findall(
-                  r"https://cdn\\.jsdelivr\\.net/npm/phaser@([^/]+)/dist/phaser\\.min\\.js",
+                  r"https://cdn\.jsdelivr\\.net/npm/phaser@([^/]+)/dist/phaser\.min\.js",
                   html
               ))
               imported.append({
@@ -112,7 +112,7 @@ jobs:
               shutil.copy2(license_src, root / "games/IMPORTED-GAMES-MIT-LICENSE.txt")
 
           (root / "games/imported-catalog.json").write_text(
-              json.dumps(imported, ensure_ascii=False, indent=2) + "\\n",
+              json.dumps(imported, ensure_ascii=False, indent=2) + "\n",
               encoding="utf-8"
           )
           print(f"Imported {len(imported)} local HTML5 games.")
