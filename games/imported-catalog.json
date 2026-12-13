@@ -1,0 +1,1315 @@
+[
+  {
+    "id": "import-6oct",
+    "name": "6 Octagons",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Octagon-tile sliding puzzle.",
+    "tags": [
+      "tiles",
+      "minimal"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/6oct/index.html",
+    "embed": "./games/puzzle/6oct/index.html",
+    "path": "./games/puzzle/6oct/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-rock-paper-scissors",
+    "name": "Rock Paper Scissors",
+    "genre": "Board",
+    "icon": "♟️",
+    "tone": "blue",
+    "desc": "The timeless hand game vs the AI.",
+    "tags": [
+      "classic",
+      "quick"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/board/rock-paper-scissors/index.html",
+    "embed": "./games/board/rock-paper-scissors/index.html",
+    "path": "./games/board/rock-paper-scissors/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-sudoku",
+    "name": "Sudoku",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Classic 9x9 number logic puzzle.",
+    "tags": [
+      "logic",
+      "numbers",
+      "classic"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/sudoku/index.html",
+    "embed": "./games/puzzle/sudoku/index.html",
+    "path": "./games/puzzle/sudoku/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-abhita",
+    "name": "Abhita",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Reflex-driven dodge mini-game.",
+    "tags": [
+      "reflex",
+      "dodge"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/abhita/index.html",
+    "embed": "./games/arcade/abhita/index.html",
+    "path": "./games/arcade/abhita/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-antigravity",
+    "name": "Anti-Gravity",
+    "genre": "Arcade",
+    "icon": "🎮",
+    "tone": "blue",
+    "desc": "Flip gravity to navigate hazards.",
+    "tags": [
+      "physics",
+      "gravity"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/platformer/antigravity/index.html",
+    "embed": "./games/platformer/antigravity/index.html",
+    "path": "./games/platformer/antigravity/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-balance-stack",
+    "name": "Balance Stack",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Stack blocks without toppling the tower.",
+    "tags": [
+      "stacking",
+      "balance"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/balance-stack/index.html",
+    "embed": "./games/arcade/balance-stack/index.html",
+    "path": "./games/arcade/balance-stack/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-basketball",
+    "name": "Basketball",
+    "genre": "Sports",
+    "icon": "🏀",
+    "tone": "blue",
+    "desc": "Arc the ball through the hoop.",
+    "tags": [
+      "hoops",
+      "arcade-sports"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/sports/basketball/index.html",
+    "embed": "./games/sports/basketball/index.html",
+    "path": "./games/sports/basketball/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-bowling",
+    "name": "Bowling",
+    "genre": "Sports",
+    "icon": "🏀",
+    "tone": "blue",
+    "desc": "Knock down all the pins.",
+    "tags": [
+      "pins",
+      "aim",
+      "sport"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/sports/bowling/index.html",
+    "embed": "./games/sports/bowling/index.html",
+    "path": "./games/sports/bowling/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-bubble-pop",
+    "name": "Bubble Pop",
+    "genre": "Casual",
+    "icon": "🍬",
+    "tone": "blue",
+    "desc": "Pop matching bubbles to score.",
+    "tags": [
+      "match",
+      "bubbles",
+      "relaxing"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/casual/bubble-pop/index.html",
+    "embed": "./games/casual/bubble-pop/index.html",
+    "path": "./games/casual/bubble-pop/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-buttermilk",
+    "name": "Buttermilk",
+    "genre": "Casual",
+    "icon": "🍬",
+    "tone": "blue",
+    "desc": "Cute pour-and-mix idle game.",
+    "tags": [
+      "idle",
+      "pour",
+      "cute"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/casual/buttermilk/index.html",
+    "embed": "./games/casual/buttermilk/index.html",
+    "path": "./games/casual/buttermilk/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-cargo-stack",
+    "name": "Cargo Stack",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Pack cargo crates without overflow.",
+    "tags": [
+      "stacking",
+      "logistics"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/cargo-stack/index.html",
+    "embed": "./games/puzzle/cargo-stack/index.html",
+    "path": "./games/puzzle/cargo-stack/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-carrom",
+    "name": "Carrom",
+    "genre": "Board",
+    "icon": "♟️",
+    "tone": "blue",
+    "desc": "Pocket the carrom pieces with skill.",
+    "tags": [
+      "table",
+      "aim",
+      "classic"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/board/carrom/index.html",
+    "embed": "./games/board/carrom/index.html",
+    "path": "./games/board/carrom/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-chess",
+    "name": "Chess",
+    "genre": "Board",
+    "icon": "♟️",
+    "tone": "blue",
+    "desc": "Classic chess vs the computer.",
+    "tags": [
+      "strategy",
+      "classic"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/board/chess/index.html",
+    "embed": "./games/board/chess/index.html",
+    "path": "./games/board/chess/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-circle-path",
+    "name": "Circle Path",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Trace the rotating circle without slipping.",
+    "tags": [
+      "timing",
+      "ring"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/circle-path/index.html",
+    "embed": "./games/arcade/circle-path/index.html",
+    "path": "./games/arcade/circle-path/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-circuit-bulb",
+    "name": "Circuit Bulb",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Wire circuits to light the bulb.",
+    "tags": [
+      "logic",
+      "wires"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/circuit-bulb/index.html",
+    "embed": "./games/puzzle/circuit-bulb/index.html",
+    "path": "./games/puzzle/circuit-bulb/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-collector",
+    "name": "Collector",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Sweep up coins before time runs out.",
+    "tags": [
+      "coins",
+      "time-attack"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/collector/index.html",
+    "embed": "./games/arcade/collector/index.html",
+    "path": "./games/arcade/collector/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-color-dash",
+    "name": "Color Dash",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Match the player's color to pass each gate.",
+    "tags": [
+      "color-match",
+      "reflex"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/color-dash/index.html",
+    "embed": "./games/arcade/color-dash/index.html",
+    "path": "./games/arcade/color-dash/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-colour-pour",
+    "name": "Colour Pour",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Sort liquids into single-color tubes.",
+    "tags": [
+      "sort",
+      "liquid",
+      "relax"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/colour-pour/index.html",
+    "embed": "./games/puzzle/colour-pour/index.html",
+    "path": "./games/puzzle/colour-pour/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-connected",
+    "name": "Connected",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Link nodes without crossing lines.",
+    "tags": [
+      "graph",
+      "logic"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/connected/index.html",
+    "embed": "./games/puzzle/connected/index.html",
+    "path": "./games/puzzle/connected/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-cooking",
+    "name": "Cooking",
+    "genre": "Casual",
+    "icon": "🍬",
+    "tone": "blue",
+    "desc": "Plate orders before the timer hits zero.",
+    "tags": [
+      "timer",
+      "kitchen"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/casual/cooking/index.html",
+    "embed": "./games/casual/cooking/index.html",
+    "path": "./games/casual/cooking/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-cool-platformer",
+    "name": "Cool Platformer",
+    "genre": "Arcade",
+    "icon": "🎮",
+    "tone": "blue",
+    "desc": "Run, jump, and dash through hazards.",
+    "tags": [
+      "jump",
+      "run",
+      "platform"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/platformer/cool-platformer/index.html",
+    "embed": "./games/platformer/cool-platformer/index.html",
+    "path": "./games/platformer/cool-platformer/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-cricket-123",
+    "name": "Cricket 1-2-3",
+    "genre": "Sports",
+    "icon": "🏀",
+    "tone": "blue",
+    "desc": "Bat through fast deliveries.",
+    "tags": [
+      "cricket",
+      "reflex"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/sports/cricket-123/index.html",
+    "embed": "./games/sports/cricket-123/index.html",
+    "path": "./games/sports/cricket-123/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-curve-snake",
+    "name": "Curve Snake",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Snake-style game with smooth curve trails.",
+    "tags": [
+      "snake",
+      "trail"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/curve-snake/index.html",
+    "embed": "./games/arcade/curve-snake/index.html",
+    "path": "./games/arcade/curve-snake/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-dodge-master",
+    "name": "Dodge Master",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Endless dodging at increasing speed.",
+    "tags": [
+      "endless",
+      "dodge"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/dodge-master/index.html",
+    "embed": "./games/arcade/dodge-master/index.html",
+    "path": "./games/arcade/dodge-master/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-dream-weaver",
+    "name": "Dream Weaver",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Weave glowing trails through a dreamscape.",
+    "tags": [
+      "chill",
+      "trail"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/dream-weaver/index.html",
+    "embed": "./games/arcade/dream-weaver/index.html",
+    "path": "./games/arcade/dream-weaver/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-ellars",
+    "name": "Ellars",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Surreal arcade dodger.",
+    "tags": [
+      "abstract",
+      "dodge"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/ellars/index.html",
+    "embed": "./games/arcade/ellars/index.html",
+    "path": "./games/arcade/ellars/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-endless-runner",
+    "name": "Endless Runner",
+    "genre": "Arcade",
+    "icon": "🏃",
+    "tone": "blue",
+    "desc": "Run forever. Dodge everything.",
+    "tags": [
+      "runner",
+      "endless"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/racing/endless-runner/index.html",
+    "embed": "./games/racing/endless-runner/index.html",
+    "path": "./games/racing/endless-runner/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-flappy",
+    "name": "Flappy",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Tap to flap. Don't hit the pipes.",
+    "tags": [
+      "tap",
+      "one-button",
+      "classic"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/flappy/index.html",
+    "embed": "./games/arcade/flappy/index.html",
+    "path": "./games/arcade/flappy/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-flip-jump",
+    "name": "Flip Jump",
+    "genre": "Arcade",
+    "icon": "🎮",
+    "tone": "blue",
+    "desc": "Flip the world to land safely.",
+    "tags": [
+      "gravity",
+      "flip"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/platformer/flip-jump/index.html",
+    "embed": "./games/platformer/flip-jump/index.html",
+    "path": "./games/platformer/flip-jump/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-fly-monkey",
+    "name": "Fly Monkey",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Swing the monkey through the canopy.",
+    "tags": [
+      "swing",
+      "jungle"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/fly-monkey/index.html",
+    "embed": "./games/arcade/fly-monkey/index.html",
+    "path": "./games/arcade/fly-monkey/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-football",
+    "name": "Football",
+    "genre": "Sports",
+    "icon": "🏀",
+    "tone": "blue",
+    "desc": "Score goals in a fast-paced footy match.",
+    "tags": [
+      "soccer",
+      "goals"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/sports/football/index.html",
+    "embed": "./games/sports/football/index.html",
+    "path": "./games/sports/football/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-forest-runner",
+    "name": "Forest Runner",
+    "genre": "Arcade",
+    "icon": "🏃",
+    "tone": "blue",
+    "desc": "Sprint through a forest — dodge logs and gaps.",
+    "tags": [
+      "runner",
+      "forest"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/racing/forest-runner/index.html",
+    "embed": "./games/racing/forest-runner/index.html",
+    "path": "./games/racing/forest-runner/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-four-dots",
+    "name": "Four Dots",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Tap dots in the right pattern.",
+    "tags": [
+      "pattern",
+      "tap"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/four-dots/index.html",
+    "embed": "./games/puzzle/four-dots/index.html",
+    "path": "./games/puzzle/four-dots/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-fruit-basket",
+    "name": "Fruit Basket",
+    "genre": "Casual",
+    "icon": "🍬",
+    "tone": "blue",
+    "desc": "Catch falling fruits in your basket.",
+    "tags": [
+      "catch",
+      "fruits",
+      "cute"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/casual/fruit-basket/index.html",
+    "embed": "./games/casual/fruit-basket/index.html",
+    "path": "./games/casual/fruit-basket/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-luma-bounce",
+    "name": "LumaBounce",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Bouncy reflex arcade game.",
+    "tags": [
+      "bounce",
+      "reflex"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/luma-bounce/index.html",
+    "embed": "./games/arcade/luma-bounce/index.html",
+    "path": "./games/arcade/luma-bounce/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-hex-puzzle",
+    "name": "Hex Puzzle",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Place hex blocks to clear the board.",
+    "tags": [
+      "hex",
+      "blocks"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/hex-puzzle/index.html",
+    "embed": "./games/puzzle/hex-puzzle/index.html",
+    "path": "./games/puzzle/hex-puzzle/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-link",
+    "name": "Link",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Link matching tiles by shortest path.",
+    "tags": [
+      "match",
+      "mahjong"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/link/index.html",
+    "embed": "./games/puzzle/link/index.html",
+    "path": "./games/puzzle/link/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-ludo",
+    "name": "Ludo",
+    "genre": "Board",
+    "icon": "♟️",
+    "tone": "blue",
+    "desc": "Classic Ludo — you vs 3 AI opponents.",
+    "tags": [
+      "dice",
+      "classic",
+      "family"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/board/ludo/index.html",
+    "embed": "./games/board/ludo/index.html",
+    "path": "./games/board/ludo/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-memory",
+    "name": "Memory",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Flip cards. Find pairs.",
+    "tags": [
+      "memory",
+      "cards",
+      "classic"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/memory/index.html",
+    "embed": "./games/puzzle/memory/index.html",
+    "path": "./games/puzzle/memory/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-memory-cards",
+    "name": "Memory Cards",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Card-matching memory test.",
+    "tags": [
+      "memory",
+      "cards"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/memory-cards/index.html",
+    "embed": "./games/puzzle/memory-cards/index.html",
+    "path": "./games/puzzle/memory-cards/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-number-merge",
+    "name": "Number Merge",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Merge same numbers, climb the score.",
+    "tags": [
+      "merge",
+      "numbers"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/number-merge/index.html",
+    "embed": "./games/puzzle/number-merge/index.html",
+    "path": "./games/puzzle/number-merge/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-pairing",
+    "name": "Pairing",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Pair up matching items quickly.",
+    "tags": [
+      "match",
+      "quick"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/pairing/index.html",
+    "embed": "./games/puzzle/pairing/index.html",
+    "path": "./games/puzzle/pairing/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-pathfinder",
+    "name": "Pathfinder",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Solve maze paths under time pressure.",
+    "tags": [
+      "maze",
+      "path"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/pathfinder/index.html",
+    "embed": "./games/puzzle/pathfinder/index.html",
+    "path": "./games/puzzle/pathfinder/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-perfect-square",
+    "name": "Perfect Square",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Tap when the square aligns perfectly.",
+    "tags": [
+      "timing",
+      "precision"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/perfect-square/index.html",
+    "embed": "./games/puzzle/perfect-square/index.html",
+    "path": "./games/puzzle/perfect-square/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-quiz",
+    "name": "Quiz",
+    "genre": "Word & Quiz",
+    "icon": "🔤",
+    "tone": "blue",
+    "desc": "Test your knowledge across categories.",
+    "tags": [
+      "trivia",
+      "education"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/word-quiz/quiz/index.html",
+    "embed": "./games/word-quiz/quiz/index.html",
+    "path": "./games/word-quiz/quiz/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-road-cross",
+    "name": "Road Cross",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Cross busy roads safely.",
+    "tags": [
+      "frogger",
+      "timing"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/road-cross/index.html",
+    "embed": "./games/arcade/road-cross/index.html",
+    "path": "./games/arcade/road-cross/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-screw-master",
+    "name": "Screw Master",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Unscrew and sort the metal pieces.",
+    "tags": [
+      "sort",
+      "mechanical"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/screw-master/index.html",
+    "embed": "./games/puzzle/screw-master/index.html",
+    "path": "./games/puzzle/screw-master/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-shape-collector",
+    "name": "Shape Collector",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Catch only the matching shapes.",
+    "tags": [
+      "shapes",
+      "match"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/shape-collector/index.html",
+    "embed": "./games/arcade/shape-collector/index.html",
+    "path": "./games/arcade/shape-collector/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-shape-fitter",
+    "name": "Shape Fitter",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Fit shapes into the right slots.",
+    "tags": [
+      "shapes",
+      "kids"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/shape-fitter/index.html",
+    "embed": "./games/puzzle/shape-fitter/index.html",
+    "path": "./games/puzzle/shape-fitter/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-signal-circuit",
+    "name": "Signal Circuit",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Route signals through circuit gates.",
+    "tags": [
+      "logic",
+      "circuit"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/signal-circuit/index.html",
+    "embed": "./games/puzzle/signal-circuit/index.html",
+    "path": "./games/puzzle/signal-circuit/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-sky-high",
+    "name": "Sky High",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Climb endlessly into the sky.",
+    "tags": [
+      "climb",
+      "endless"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/sky-high/index.html",
+    "embed": "./games/arcade/sky-high/index.html",
+    "path": "./games/arcade/sky-high/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-slide-puzzle",
+    "name": "Slide Puzzle",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Reassemble the image by sliding tiles.",
+    "tags": [
+      "sliding",
+      "classic"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/slide-puzzle/index.html",
+    "embed": "./games/puzzle/slide-puzzle/index.html",
+    "path": "./games/puzzle/slide-puzzle/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-snake-and-ladder",
+    "name": "Snake & Ladder",
+    "genre": "Board",
+    "icon": "♟️",
+    "tone": "blue",
+    "desc": "Roll the dice. Climb. Slide. Win.",
+    "tags": [
+      "dice",
+      "family",
+      "classic"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/board/snake-and-ladder/index.html",
+    "embed": "./games/board/snake-and-ladder/index.html",
+    "path": "./games/board/snake-and-ladder/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-spaceman",
+    "name": "Spaceman",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Float and survive in zero gravity.",
+    "tags": [
+      "space",
+      "float"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/spaceman/index.html",
+    "embed": "./games/arcade/spaceman/index.html",
+    "path": "./games/arcade/spaceman/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-space-waves",
+    "name": "Space Waves",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Surf waves of space debris.",
+    "tags": [
+      "space",
+      "wave"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/space-waves/index.html",
+    "embed": "./games/arcade/space-waves/index.html",
+    "path": "./games/arcade/space-waves/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-square-one",
+    "name": "Square One",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Slide squares to clear the board.",
+    "tags": [
+      "sliding",
+      "minimal"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/square-one/index.html",
+    "embed": "./games/puzzle/square-one/index.html",
+    "path": "./games/puzzle/square-one/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-stick-game",
+    "name": "Stick Game",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Draw sticks to bridge gaps.",
+    "tags": [
+      "stick",
+      "draw"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/stick-game/index.html",
+    "embed": "./games/arcade/stick-game/index.html",
+    "path": "./games/arcade/stick-game/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-table-tennis",
+    "name": "Table Tennis",
+    "genre": "Sports",
+    "icon": "🏀",
+    "tone": "blue",
+    "desc": "Volley the ping-pong ball.",
+    "tags": [
+      "pong",
+      "sport"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/sports/table-tennis/index.html",
+    "embed": "./games/sports/table-tennis/index.html",
+    "path": "./games/sports/table-tennis/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-tap-target",
+    "name": "Tap Target",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Tap targets before they vanish.",
+    "tags": [
+      "tap",
+      "reflex"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/tap-target/index.html",
+    "embed": "./games/arcade/tap-target/index.html",
+    "path": "./games/arcade/tap-target/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-tic-tac-toe",
+    "name": "Tic-Tac-Toe",
+    "genre": "Board",
+    "icon": "♟️",
+    "tone": "blue",
+    "desc": "X's and O's. Three in a row wins.",
+    "tags": [
+      "classic",
+      "quick"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/board/tic-tac-toe/index.html",
+    "embed": "./games/board/tic-tac-toe/index.html",
+    "path": "./games/board/tic-tac-toe/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-tile-tap",
+    "name": "Tile Tap",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Tap only the dark tiles. Don't miss.",
+    "tags": [
+      "tap",
+      "tile",
+      "classic"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/tile-tap/index.html",
+    "embed": "./games/puzzle/tile-tap/index.html",
+    "path": "./games/puzzle/tile-tap/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-unruly",
+    "name": "Unruly",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Place tiles by no-three-in-a-row rules.",
+    "tags": [
+      "logic",
+      "binary"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/unruly/index.html",
+    "embed": "./games/puzzle/unruly/index.html",
+    "path": "./games/puzzle/unruly/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-whack-a-bug",
+    "name": "Whack-a-Bug",
+    "genre": "Arcade",
+    "icon": "🕹️",
+    "tone": "blue",
+    "desc": "Bonk the bugs as they pop up.",
+    "tags": [
+      "whack",
+      "reflex"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/arcade/whack-a-bug/index.html",
+    "embed": "./games/arcade/whack-a-bug/index.html",
+    "path": "./games/arcade/whack-a-bug/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-words-of-wonder",
+    "name": "Words of Wonder",
+    "genre": "Word & Quiz",
+    "icon": "🔤",
+    "tone": "blue",
+    "desc": "Build words from a wheel of letters.",
+    "tags": [
+      "letters",
+      "spelling"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/word-quiz/words-of-wonder/index.html",
+    "embed": "./games/word-quiz/words-of-wonder/index.html",
+    "path": "./games/word-quiz/words-of-wonder/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  },
+  {
+    "id": "import-line-trap",
+    "name": "Line Trap",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "blue",
+    "desc": "Trap the dot inside your line.",
+    "tags": [
+      "draw",
+      "minimal"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/puzzle/line-trap/index.html",
+    "embed": "./games/puzzle/line-trap/index.html",
+    "path": "./games/puzzle/line-trap/index.html",
+    "source": "sausi-7/games",
+    "license": "MIT"
+  }
+]
