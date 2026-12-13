@@ -27,12 +27,15 @@ jobs:
         run: |
           git clone https://github.com/sausi-7/games.git /tmp/nova-game-source
           git -C /tmp/nova-game-source checkout c97ef8bec4a4ce3154b4345a79aeda3ea2a6a465
+          git clone https://github.com/mashukui/web-games.git /tmp/nova-single-file-games
+          git -C /tmp/nova-single-file-games checkout b718ed3c2b92aea243023a7cd07668481584027f
           python - <<'PY'
           import json, re, shutil, urllib.request
           from pathlib import Path
 
           root = Path(".").resolve()
           source = Path("/tmp/nova-game-source")
+          source2 = Path("/tmp/nova-single-file-games")
           allow = set(["6oct","rock-paper-scissors","sudoku","basketball","bowling","bubble-pop","buttermilk","cargo-stack","carrom","chess","circuit-bulb","colour-pour","connected","cooking","cricket-123","football","four-dots","fruit-basket","hex-puzzle","link","ludo","memory","memory-cards","number-merge","pairing","pathfinder","perfect-square","quiz","screw-master","shape-fitter","signal-circuit","slide-puzzle","snake-and-ladder","square-one","table-tennis","tic-tac-toe","tile-tap","unruly","words-of-wonder","line-trap","abhita","balance-stack","circle-path","collector","color-dash","curve-snake","dodge-master","dream-weaver","ellars","endless-runner","flappy","flip-jump","fly-monkey","forest-runner","luma-bounce","road-cross","shape-collector","sky-high","spaceman","space-waves","stick-game","tap-target","whack-a-bug","antigravity","cool-platformer"])
           registry = json.loads((source / "games/registry.json").read_text(encoding="utf-8"))
           genre_map = {
@@ -106,6 +109,56 @@ jobs:
                   local = Path("../../../assets/vendor") / f"phaser-{version}.min.js"
                   html = html.replace(remote, local.as_posix())
               html_path.write_text(html, encoding="utf-8")
+
+          allow2 = set(["air-hockey","ant-flap","ant-jump","balloon-pop","block-drop","checkers","connect-four","dino-run","gem-match","gomoku","hanoi","helix-drop","hoop-shot","lights-out","mahjong-link","mancala","maze-muncher","merge-drop","mini-golf","nonogram","paddle-duel","piano-tap","pipe-connect","reversi","rush-hour","simon-says","slide-puzzle","snakes-ladders","sokoban","stack-tower","water-sort"])
+          meta2 = {
+              "air-hockey": ("Sports", "🏒"), "ant-flap": ("Arcade", "🐜"),
+              "ant-jump": ("Arcade", "🦗"), "balloon-pop": ("Casual", "🎈"),
+              "block-drop": ("Puzzle", "🧊"), "checkers": ("Board", "🔴"),
+              "connect-four": ("Board", "🟡"), "dino-run": ("Arcade", "🦖"),
+              "gem-match": ("Puzzle", "💎"), "gomoku": ("Board", "⚫"),
+              "hanoi": ("Puzzle", "🗼"), "helix-drop": ("Arcade", "🌀"),
+              "hoop-shot": ("Sports", "🏀"), "lights-out": ("Puzzle", "💡"),
+              "mahjong-link": ("Puzzle", "🀄"), "mancala": ("Board", "🪨"),
+              "maze-muncher": ("Puzzle", "🧩"), "merge-drop": ("Puzzle", "🍉"),
+              "mini-golf": ("Sports", "⛳"), "nonogram": ("Puzzle", "🔲"),
+              "paddle-duel": ("Sports", "🏓"), "piano-tap": ("Casual", "🎹"),
+              "pipe-connect": ("Puzzle", "🔧"), "reversi": ("Board", "⚪"),
+              "rush-hour": ("Puzzle", "🚗"), "simon-says": ("Casual", "🎨"),
+              "slide-puzzle": ("Puzzle", "🧩"), "snakes-ladders": ("Board", "🎲"),
+              "sokoban": ("Puzzle", "📦"), "stack-tower": ("Arcade", "🏗️"),
+              "water-sort": ("Puzzle", "🧪")
+          }
+          for slug in sorted(allow2):
+              game_file = source2 / slug / "index.html"
+              if not game_file.is_file():
+                  print(f"Skipping unavailable single-file game: {slug}")
+                  continue
+              target_dir = root / "games/extra" / slug
+              target_dir.mkdir(parents=True, exist_ok=True)
+              shutil.copy2(game_file, target_dir / "index.html")
+              genre, icon = meta2[slug]
+              imported.append({
+                  "id": "extra-" + slug,
+                  "name": slug.replace("-", " ").title(),
+                  "genre": genre,
+                  "icon": icon,
+                  "tone": "cyan",
+                  "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+                  "tags": ["Local HTML", "Single file"],
+                  "local": True,
+                  "mobile": False,
+                  "platform": "Touch support varies",
+                  "url": f"./games/extra/{slug}/index.html",
+                  "embed": f"./games/extra/{slug}/index.html",
+                  "path": f"./games/extra/{slug}/index.html",
+                  "source": "mashukui/web-games",
+                  "license": "MIT"
+              })
+
+          license_src2 = source2 / "LICENSE"
+          if license_src2.is_file():
+              shutil.copy2(license_src2, root / "games/EXTRA-GAMES-MIT-LICENSE.txt")
 
           license_src = source / "LICENSE"
           if license_src.is_file():
