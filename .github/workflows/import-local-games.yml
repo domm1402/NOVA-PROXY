@@ -215,5 +215,16 @@ jobs:
           else
             git commit -m "Import local HTML5 game collection"
             git pull --rebase origin main
-            git push origin HEAD:main
+            git config http.postBuffer 524288000
+            git config pack.windowMemory 100m
+            git config pack.packSizeLimit 100m
+            for attempt in 1 2 3 4; do
+              if git -c http.version=HTTP/1.1 push origin HEAD:main; then
+                exit 0
+              fi
+              echo "Push attempt $attempt failed; retrying after a short wait."
+              sleep 10
+            done
+            echo "All push attempts failed."
+            exit 1
           fi
