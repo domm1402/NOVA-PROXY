@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080b14">
+<title>GN Math Mode · NOVA</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#080b14;color:#f5f6ff;font:14px/1.4 system-ui,-apple-system,Segoe UI,sans-serif}
+.modebar{height:58px;display:flex;align-items:center;gap:8px;padding:0 16px;background:#0e1323;border-bottom:1px solid #29314d;position:relative;z-index:2;white-space:nowrap;overflow-x:auto}
+.brand{font-weight:900;font-size:17px;letter-spacing:-.6px;margin-right:auto}.brand span{color:#a995ff}
+.modebar a{color:#b8c0d8;text-decoration:none;padding:8px 11px;border:1px solid #303a57;border-radius:9px;font-size:12px}.modebar a:hover,.modebar a.active{background:#282344;border-color:#7563b4;color:white}
+.framewrap{height:calc(100% - 58px);position:relative}.framewrap iframe{border:0;width:100%;height:100%;background:#111}
+.fallback{position:absolute;right:14px;bottom:14px;padding:10px 13px;background:#171d30;border:1px solid #505a78;border-radius:10px;color:#fff;text-decoration:none;font-size:12px;box-shadow:0 5px 24px #0008}
+@media(max-width:600px){.modebar{padding:0 9px;gap:6px}.brand{font-size:15px}.modebar a{padding:7px 9px;font-size:11px}}
+</style>
+</head>
+<body>
+<nav class="modebar" aria-label="Arcade modes">
+<a class="brand" href="../../index.html">NOVA<span>.</span></a>
+<a href="../../index.html">NOVA Arcade</a>
+<a class="active" href="./">GN Math</a>
+<a href="../reids-games/">Reid’s Games</a>
+<a href="../dogeub/">Dogeub · soon</a>
+</nav>
+<main class="framewrap">
+<iframe src="https://gn-math.github.io/" title="GN Math" allow="fullscreen; autoplay; gamepad" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<a class="fallback" href="https://gn-math.github.io/" target="_blank" rel="noopener noreferrer">Open GN Math separately ↗</a>
+</main>
+</body>
+</html>
