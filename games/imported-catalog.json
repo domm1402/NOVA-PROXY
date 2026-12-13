@@ -1311,5 +1311,625 @@
     "path": "./games/puzzle/line-trap/index.html",
     "source": "sausi-7/games",
     "license": "MIT"
+  },
+  {
+    "id": "extra-air-hockey",
+    "name": "Air Hockey",
+    "genre": "Sports",
+    "icon": "🏒",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/air-hockey/index.html",
+    "embed": "./games/extra/air-hockey/index.html",
+    "path": "./games/extra/air-hockey/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-ant-flap",
+    "name": "Ant Flap",
+    "genre": "Arcade",
+    "icon": "🐜",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/ant-flap/index.html",
+    "embed": "./games/extra/ant-flap/index.html",
+    "path": "./games/extra/ant-flap/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-ant-jump",
+    "name": "Ant Jump",
+    "genre": "Arcade",
+    "icon": "🦗",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/ant-jump/index.html",
+    "embed": "./games/extra/ant-jump/index.html",
+    "path": "./games/extra/ant-jump/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-balloon-pop",
+    "name": "Balloon Pop",
+    "genre": "Casual",
+    "icon": "🎈",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/balloon-pop/index.html",
+    "embed": "./games/extra/balloon-pop/index.html",
+    "path": "./games/extra/balloon-pop/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-block-drop",
+    "name": "Block Drop",
+    "genre": "Puzzle",
+    "icon": "🧊",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/block-drop/index.html",
+    "embed": "./games/extra/block-drop/index.html",
+    "path": "./games/extra/block-drop/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-checkers",
+    "name": "Checkers",
+    "genre": "Board",
+    "icon": "🔴",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/checkers/index.html",
+    "embed": "./games/extra/checkers/index.html",
+    "path": "./games/extra/checkers/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-connect-four",
+    "name": "Connect Four",
+    "genre": "Board",
+    "icon": "🟡",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/connect-four/index.html",
+    "embed": "./games/extra/connect-four/index.html",
+    "path": "./games/extra/connect-four/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-dino-run",
+    "name": "Dino Run",
+    "genre": "Arcade",
+    "icon": "🦖",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/dino-run/index.html",
+    "embed": "./games/extra/dino-run/index.html",
+    "path": "./games/extra/dino-run/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-gem-match",
+    "name": "Gem Match",
+    "genre": "Puzzle",
+    "icon": "💎",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/gem-match/index.html",
+    "embed": "./games/extra/gem-match/index.html",
+    "path": "./games/extra/gem-match/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-gomoku",
+    "name": "Gomoku",
+    "genre": "Board",
+    "icon": "⚫",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/gomoku/index.html",
+    "embed": "./games/extra/gomoku/index.html",
+    "path": "./games/extra/gomoku/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-hanoi",
+    "name": "Hanoi",
+    "genre": "Puzzle",
+    "icon": "🗼",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/hanoi/index.html",
+    "embed": "./games/extra/hanoi/index.html",
+    "path": "./games/extra/hanoi/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-helix-drop",
+    "name": "Helix Drop",
+    "genre": "Arcade",
+    "icon": "🌀",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/helix-drop/index.html",
+    "embed": "./games/extra/helix-drop/index.html",
+    "path": "./games/extra/helix-drop/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-hoop-shot",
+    "name": "Hoop Shot",
+    "genre": "Sports",
+    "icon": "🏀",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/hoop-shot/index.html",
+    "embed": "./games/extra/hoop-shot/index.html",
+    "path": "./games/extra/hoop-shot/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-lights-out",
+    "name": "Lights Out",
+    "genre": "Puzzle",
+    "icon": "💡",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/lights-out/index.html",
+    "embed": "./games/extra/lights-out/index.html",
+    "path": "./games/extra/lights-out/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-mahjong-link",
+    "name": "Mahjong Link",
+    "genre": "Puzzle",
+    "icon": "🀄",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/mahjong-link/index.html",
+    "embed": "./games/extra/mahjong-link/index.html",
+    "path": "./games/extra/mahjong-link/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-mancala",
+    "name": "Mancala",
+    "genre": "Board",
+    "icon": "🪨",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/mancala/index.html",
+    "embed": "./games/extra/mancala/index.html",
+    "path": "./games/extra/mancala/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-maze-muncher",
+    "name": "Maze Muncher",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/maze-muncher/index.html",
+    "embed": "./games/extra/maze-muncher/index.html",
+    "path": "./games/extra/maze-muncher/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-merge-drop",
+    "name": "Merge Drop",
+    "genre": "Puzzle",
+    "icon": "🍉",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/merge-drop/index.html",
+    "embed": "./games/extra/merge-drop/index.html",
+    "path": "./games/extra/merge-drop/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-mini-golf",
+    "name": "Mini Golf",
+    "genre": "Sports",
+    "icon": "⛳",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/mini-golf/index.html",
+    "embed": "./games/extra/mini-golf/index.html",
+    "path": "./games/extra/mini-golf/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-nonogram",
+    "name": "Nonogram",
+    "genre": "Puzzle",
+    "icon": "🔲",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/nonogram/index.html",
+    "embed": "./games/extra/nonogram/index.html",
+    "path": "./games/extra/nonogram/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-paddle-duel",
+    "name": "Paddle Duel",
+    "genre": "Sports",
+    "icon": "🏓",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/paddle-duel/index.html",
+    "embed": "./games/extra/paddle-duel/index.html",
+    "path": "./games/extra/paddle-duel/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-piano-tap",
+    "name": "Piano Tap",
+    "genre": "Casual",
+    "icon": "🎹",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/piano-tap/index.html",
+    "embed": "./games/extra/piano-tap/index.html",
+    "path": "./games/extra/piano-tap/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-pipe-connect",
+    "name": "Pipe Connect",
+    "genre": "Puzzle",
+    "icon": "🔧",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/pipe-connect/index.html",
+    "embed": "./games/extra/pipe-connect/index.html",
+    "path": "./games/extra/pipe-connect/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-reversi",
+    "name": "Reversi",
+    "genre": "Board",
+    "icon": "⚪",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/reversi/index.html",
+    "embed": "./games/extra/reversi/index.html",
+    "path": "./games/extra/reversi/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-rush-hour",
+    "name": "Rush Hour",
+    "genre": "Puzzle",
+    "icon": "🚗",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/rush-hour/index.html",
+    "embed": "./games/extra/rush-hour/index.html",
+    "path": "./games/extra/rush-hour/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-simon-says",
+    "name": "Simon Says",
+    "genre": "Casual",
+    "icon": "🎨",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/simon-says/index.html",
+    "embed": "./games/extra/simon-says/index.html",
+    "path": "./games/extra/simon-says/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-slide-puzzle",
+    "name": "Slide Puzzle",
+    "genre": "Puzzle",
+    "icon": "🧩",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/slide-puzzle/index.html",
+    "embed": "./games/extra/slide-puzzle/index.html",
+    "path": "./games/extra/slide-puzzle/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-snakes-ladders",
+    "name": "Snakes Ladders",
+    "genre": "Board",
+    "icon": "🎲",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/snakes-ladders/index.html",
+    "embed": "./games/extra/snakes-ladders/index.html",
+    "path": "./games/extra/snakes-ladders/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-sokoban",
+    "name": "Sokoban",
+    "genre": "Puzzle",
+    "icon": "📦",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/sokoban/index.html",
+    "embed": "./games/extra/sokoban/index.html",
+    "path": "./games/extra/sokoban/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-stack-tower",
+    "name": "Stack Tower",
+    "genre": "Arcade",
+    "icon": "🏗️",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/stack-tower/index.html",
+    "embed": "./games/extra/stack-tower/index.html",
+    "path": "./games/extra/stack-tower/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
+  },
+  {
+    "id": "extra-water-sort",
+    "name": "Water Sort",
+    "genre": "Puzzle",
+    "icon": "🧪",
+    "tone": "cyan",
+    "desc": "Standalone HTML5 game from the MIT-licensed Web Games collection.",
+    "tags": [
+      "Local HTML",
+      "Single file"
+    ],
+    "local": true,
+    "mobile": false,
+    "platform": "Touch support varies",
+    "url": "./games/extra/water-sort/index.html",
+    "embed": "./games/extra/water-sort/index.html",
+    "path": "./games/extra/water-sort/index.html",
+    "source": "mashukui/web-games",
+    "license": "MIT"
   }
 ]
