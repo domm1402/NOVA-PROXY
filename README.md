@@ -10,6 +10,9 @@ A multi-mode browser arcade with a locally hosted HTML5 game library and separat
 
 Every mode has the same top navigation so users can switch between them.
 
+## Galaxy-themed main menu
+The main NOVA Arcade page now has an animated starfield, drifting nebula glow, and a subtle cursor-aura trail. It also includes 20 curated game entries linking to single-file HTML games in [CoolDude2349/Offline-HTML-Games-Pack](https://github.com/CoolDude2349/Offline-HTML-Games-Pack). Those pack entries are served from jsDelivr and are **not copied into NOVA's repository**, so they are online links rather than locally hosted NOVA files. The original pack describes its collection as offline-capable single-file games; browser and publisher compatibility can still vary.
+
 ## Local HTML game collection
 The `games/` directory contains NOVA's original small games plus 96 imported game projects:
 - 65 games from `sausi-7/games`
@@ -34,7 +37,7 @@ Open `index.html` in a modern browser, or serve the repository with a static web
 - One-click switching between the portal modes
 
 ## Notes
-- The 96 imported games are real project files stored in this repository; the 31 Reid’s Games entries are third-party links from the uploaded HTML, not locally hosted files.
+- The 96 imported games are real project files stored in this repository; the 31 Reid’s Games entries and 20 Offline-HTML-Games-Pack entries are third-party links, not locally hosted files.
 - Touch support varies by game. Mobile Mode changes the portal layout but cannot add touch controls to a game that does not support them.
 - External publishers may block embedding, move, or remove their games.
 - Keep the upstream MIT licence notices when redistributing the imported source.
