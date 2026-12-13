@@ -21,9 +21,34 @@ body.mobile-mode .content{max-width:920px}body.mobile-mode .grid{grid-template-c
 @media(max-width:1080px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.orbit{right:-10%}.spark{right:10%}}
 @media(max-width:720px){.shell{display:block}.sidebar{position:fixed;left:-270px;width:250px;transition:left .22s;box-shadow:16px 0 40px #0008}.sidebar.open{left:0}.menu-button{display:block;margin-right:11px}.topbar{height:62px;padding:0 15px;justify-content:start}.crumb{flex:1}.topright{gap:7px}.content{padding:22px 15px}.hero{min-height:305px;padding:27px 21px}.hero h1{font-size:45px}.spark,.orbit{opacity:.3}.spark{right:6%;top:40px}.toolbar{margin-top:28px}.grid{grid-template-columns:1fr}.game-card{min-height:206px}.footer{font-size:9px}.top-pill{display:none}body.mobile-mode .grid{grid-template-columns:1fr}body.mobile-mode .hero h1{font-size:48px}.viewer{padding:8px}.viewer-bar{flex-wrap:wrap}.viewer-bar strong{flex:1}.viewer-bar button{padding:9px}.viewer-note{font-size:10px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+/* NOVA GALAXY LAYER */
+body{background:#050611;color:#f7f4ff}
+#nova-stars,#nova-trail{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#nova-stars{z-index:-1;opacity:.9}
+#nova-trail{z-index:50;mix-blend-mode:screen}
+body:before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 18% 28%,#5535a633,transparent 34%),radial-gradient(ellipse at 82% 18%,#235f9d30,transparent 30%),radial-gradient(ellipse at 70% 82%,#8d3d9630,transparent 36%);filter:blur(28px);animation:nebula-drift 24s ease-in-out infinite alternate}
+@keyframes nebula-drift{from{transform:translate3d(-1.5%,0,0) scale(1)}to{transform:translate3d(1.5%,1%,0) scale(1.06)}}
+.sidebar{background:#080b1beF;border-right-color:#35305b;box-shadow:8px 0 50px #05061155}
+.topbar{background:#070918d9;border-bottom-color:#302b51}
+.hero{background:linear-gradient(115deg,#10152ceF,#211a42eF 56%,#151d3bF2);border-color:#6957a5;box-shadow:0 18px 70px #4e3a9a24,inset 0 1px #ffffff16}
+.hero:before{background-image:radial-gradient(#c8bbff77 .8px,transparent .9px);background-size:22px 22px;mask-image:linear-gradient(90deg,#000,transparent 95%);opacity:.32}
+.hero h1 span{background:linear-gradient(90deg,#c7b5ff,#89e6ff 55%,#f0a8ed);-webkit-background-clip:text;background-clip:text;color:transparent}
+.orbit{border-color:#bba5ff70;box-shadow:0 0 50px #9b7bff24}
+.spark{box-shadow:0 0 30px #b69aff55,0 0 90px #7e6aff33;animation:spark-float 6s ease-in-out infinite}
+@keyframes spark-float{0%,100%{transform:translateY(0) rotate(12deg)}50%{transform:translateY(-10px) rotate(20deg)}}
+.game-card{background:linear-gradient(145deg,#171a33eF,#0c1225f5);border-color:#34315a;box-shadow:inset 0 1px #ffffff0a}
+.game-card:hover{border-color:#9c83e8;box-shadow:0 16px 38px #09061188,0 0 24px #9075ed1f}
+.chip.active,.action{background:linear-gradient(120deg,#35295d,#273c61);border-color:#7c6bb8}
+.search{border-color:#62558d;box-shadow:0 10px 34px #070611aa,0 0 25px #8c71db18}
+.brand span{background:linear-gradient(90deg,#c4b2ff,#8be5ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(prefers-reduced-motion:reduce){body:before,.spark{animation:none!important}#nova-trail{display:none}}
+@media(pointer:coarse){#nova-trail{display:none}}
+
 </style>
 </head>
 <body>
+<canvas id="nova-stars" aria-hidden="true"></canvas><canvas id="nova-trail" aria-hidden="true"></canvas>
 <div class="shell">
 <aside class="sidebar" id="sidebar">
 <a class="brand" href="#" aria-label="NOVA home"><img src="./assets/nova-mark.svg" alt=""><span>NOVA.</span></a>
@@ -96,7 +121,27 @@ const games=[
 {id:'excalidraw',name:'Excalidraw',genre:'Creative',icon:'✏️',tone:'cyan',desc:'Sketch diagrams and ideas on a simple virtual whiteboard.',platform:'Mobile + Desktop',mobile:true,url:'https://excalidraw.com/',embed:'https://excalidraw.com/',tags:['Drawing','Whiteboard']},
 {id:'monkeytype',name:'Monkeytype',genre:'Puzzle',icon:'⌨️',tone:'',desc:'Improve typing speed with clean, customisable tests.',platform:'Mobile + Desktop',mobile:true,url:'https://monkeytype.com/',embed:'https://monkeytype.com/',tags:['Typing','Practice']},
 {id:'chrome-dino',name:'Chrome Dino',genre:'Arcade',icon:'🦖',tone:'green',desc:'A simple endless runner from the Chrome team.',platform:'Mobile + Desktop',mobile:true,url:'https://chromedino.com/',embed:'https://chromedino.com/',tags:['Runner','Classic']},
-{id:'paper-io',name:'Paper.io 2',genre:'Arcade',icon:'🟦',tone:'blue',desc:'Claim territory by drawing loops and returning to safety.',platform:'Mobile + Desktop',mobile:true,url:'https://poki.com/en/g/paper-io-2',embed:'https://poki.com/en/g/paper-io-2',tags:['Territory','Arcade']}
+{id:'paper-io',name:'Paper.io 2',genre:'Arcade',icon:'🟦',tone:'blue',desc:'Claim territory by drawing loops and returning to safety.',platform:'Mobile + Desktop',mobile:true,url:'https://poki.com/en/g/paper-io-2',embed:'https://poki.com/en/g/paper-io-2',tags:['Territory','Arcade']},
+{id:'pack-2048-cupcakes',name:'2048 Cupcakes',genre:'Puzzle',icon:'🧁',tone:'cyan',desc:'Merge matching cupcake tiles in this sweet number puzzle.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/2048cupcakes.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/2048cupcakes.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-soccer',name:'1 on 1 Soccer',genre:'Sports',icon:'⚽',tone:'orange',desc:'A quick one-on-one football match.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/1on1soccer.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/1on1soccer.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-tennis',name:'1 on 1 Tennis',genre:'Sports',icon:'🎾',tone:'orange',desc:'A compact tennis game for quick rallies.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/1on1tennis.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/1on1tennis.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-basketball-legends',name:'Basketball Legends',genre:'Sports',icon:'🏀',tone:'orange',desc:'Play arcade-style basketball challenges.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/basketballlegends.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/basketballlegends.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-basketball-random',name:'Basket Random',genre:'Sports',icon:'🏀',tone:'orange',desc:'A playful, physics-based basketball game.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/basketrandom.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/basketrandom.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-bloxorz',name:'Bloxorz',genre:'Puzzle',icon:'🧊',tone:'cyan',desc:'Guide a block through a logic maze and reach the goal.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/bloxorz.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/bloxorz.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-bubble-shooter',name:'Bubble Shooter',genre:'Puzzle',icon:'🫧',tone:'cyan',desc:'Match colours and clear the bubble board.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/bubbleshooter.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/bubbleshooter.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-candy-crush',name:'Candy Crush',genre:'Puzzle',icon:'🍬',tone:'cyan',desc:'Match colourful candies to complete each board.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/candycrush.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/candycrush.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-capybara-clicker',name:'Capybara Clicker',genre:'Casual',icon:'🦫',tone:'green',desc:'A lighthearted clicker game starring capybaras.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/capybaraclicker.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/capybaraclicker.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-car-drawing',name:'Car Drawing',genre:'Creative',icon:'🚗',tone:'pink',desc:'Draw a path and guide a little car along it.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/cardrawing.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/cardrawing.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-chess',name:'Chess',genre:'Board',icon:'♟️',tone:'blue',desc:'Play a classic game of strategy.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/chess.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/chess.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-circloo',name:'CircloO',genre:'Puzzle',icon:'⭕',tone:'cyan',desc:'Navigate a growing circular physics puzzle.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/circloO.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/circloO.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-circloo2',name:'CircloO 2',genre:'Puzzle',icon:'🔵',tone:'cyan',desc:'More circular platform puzzles to solve.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/circloO2.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/circloO2.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-crossy-road',name:'Crossy Road',genre:'Arcade',icon:'🐸',tone:'blue',desc:'Hop across roads and rivers while avoiding obstacles.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/crossyroad.htm',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/crossyroad.htm',tags:['Offline pack','Single-file HTML']},
+{id:'pack-cut-the-rope',name:'Cut the Rope',genre:'Puzzle',icon:'🍭',tone:'cyan',desc:'Solve physics puzzles to deliver candy to a little monster.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/cuttherope.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/cuttherope.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-doodle-jump',name:'Doodle Jump',genre:'Arcade',icon:'🐾',tone:'blue',desc:'Bounce upward through a colourful platforming challenge.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/doodlejump.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/doodlejump.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-duck-life',name:'Duck Life',genre:'Casual',icon:'🦆',tone:'green',desc:'Train a duck through friendly mini-game challenges.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/ducklife.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/ducklife.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-duck-life-2',name:'Duck Life 2',genre:'Casual',icon:'🦆',tone:'green',desc:'Continue the duck-training adventure.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/ducklife2.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/ducklife2.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-duck-life-3',name:'Duck Life 3',genre:'Casual',icon:'🦆',tone:'green',desc:'A third set of duck-training challenges.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/ducklife3.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/ducklife3.html',tags:['Offline pack','Single-file HTML']},
+{id:'pack-eggy-car',name:'Eggy Car',genre:'Racing',icon:'🥚',tone:'blue',desc:'Keep an egg steady while driving over rolling hills.',platform:'Desktop + Mobile varies',mobile:false,local:false,url:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/eggycar.html',embed:'https://cdn.jsdelivr.net/gh/CoolDude2349/Offline-HTML-Games-Pack@master/offline/eggycar.html',tags:['Offline pack','Single-file HTML']}
 ];
 const categories=['All','Racing','Arcade','Puzzle','Sports','Casual','Board','Word & Quiz','Creative'];
 async function loadImportedGames(){
@@ -142,6 +187,36 @@ $('openTab').onclick=()=>window.open(currentUrl,'_blank','noopener,noreferrer');
 $('menuBtn').onclick=()=>$('sidebar').classList.toggle('open');
 $('mobileToggle').onclick=()=>{const enabled=!document.body.classList.contains('mobile-mode');document.body.classList.toggle('mobile-mode',enabled);$('mobileToggle').setAttribute('aria-pressed',String(enabled));$('mobileToggle').textContent=enabled?'▣ MOBILE MODE: ON':'▣ MOBILE MODE: OFF';$('mobileBanner').classList.toggle('show',enabled)};
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closePreview();if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){$('search').focus();e.preventDefault()}});
+
+/* Ambient galaxy starfield and pointer aura trail */
+(()=>{
+ const starCanvas=document.getElementById('nova-stars'), trailCanvas=document.getElementById('nova-trail');
+ if(!starCanvas||!trailCanvas)return;
+ const starCtx=starCanvas.getContext('2d'), trailCtx=trailCanvas.getContext('2d');
+ const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ let w=0,h=0,dpr=1,stars=[],trail=[],pointer={x:-100,y:-100};
+ function resize(){
+  dpr=Math.min(window.devicePixelRatio||1,2);w=innerWidth;h=innerHeight;
+  for(const c of [starCanvas,trailCanvas]){c.width=Math.round(w*dpr);c.height=Math.round(h*dpr);c.style.width=w+'px';c.style.height=h+'px'}
+  starCtx.setTransform(dpr,0,0,dpr,0,0);trailCtx.setTransform(dpr,0,0,dpr,0,0);
+  stars=Array.from({length:Math.min(210,Math.floor(w*h/6500))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.25+.25,a:Math.random()*.65+.2,p:Math.random()*6.28,v:Math.random()*.18+.025}));
+ }
+ function move(e){if(e.pointerType==='touch')return;pointer={x:e.clientX,y:e.clientY};trail.push({x:pointer.x,y:pointer.y,t:performance.now()});if(trail.length>24)trail.shift()}
+ addEventListener('resize',resize,{passive:true});addEventListener('pointermove',move,{passive:true});resize();
+ function frame(now){
+  starCtx.clearRect(0,0,w,h);
+  for(const s of stars){s.p+=.012;starCtx.beginPath();starCtx.fillStyle='rgba(211,207,255,'+(s.a*(.65+.35*Math.sin(s.p)))+')';starCtx.arc(s.x,s.y,s.r,0,Math.PI*2);starCtx.fill();if(!reduced){s.y+=s.v;if(s.y>h){s.y=0;s.x=Math.random()*w}}}
+  trailCtx.clearRect(0,0,w,h);
+  if(!reduced&&trail.length>1){
+   for(let i=1;i<trail.length;i++){const a=trail[i-1],b=trail[i],age=(now-b.t)/480,alpha=Math.max(0,1-age)*(i/trail.length);if(alpha<=0)continue;trailCtx.beginPath();trailCtx.moveTo(a.x,a.y);trailCtx.lineTo(b.x,b.y);trailCtx.strokeStyle='rgba(174,145,255,'+(alpha*.8)+')';trailCtx.lineWidth=1.5+alpha*4;trailCtx.lineCap='round';trailCtx.shadowBlur=15;trailCtx.shadowColor='#9e7cff';trailCtx.stroke()}
+   trail=trail.filter(p=>now-p.t<480);
+   const glow=trailCtx.createRadialGradient(pointer.x,pointer.y,0,pointer.x,pointer.y,27);glow.addColorStop(0,'rgba(167,139,250,.2)');glow.addColorStop(1,'rgba(111,207,255,0)');trailCtx.fillStyle=glow;trailCtx.beginPath();trailCtx.arc(pointer.x,pointer.y,27,0,Math.PI*2);trailCtx.fill();
+  }
+  requestAnimationFrame(frame);
+ }
+ requestAnimationFrame(frame);
+})();
+
 $('year').textContent=new Date().getFullYear();render();
 loadImportedGames();
 </script>
