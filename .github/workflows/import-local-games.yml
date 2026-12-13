@@ -60,7 +60,7 @@ jobs:
               html_path = target_dir / "index.html"
               html = html_path.read_text(encoding="utf-8")
               versions.update(re.findall(
-                  r"https://cdn\.jsdelivr\\.net/npm/phaser@([^/]+)/dist/phaser\.min\.js",
+                  r"https://cdn\.jsdelivr\.net/npm/phaser@([^/]+)/dist/phaser\.min\.js",
                   html
               ))
               imported.append({
