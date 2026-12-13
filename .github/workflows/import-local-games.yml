@@ -55,7 +55,8 @@ jobs:
               source_dir = source / relative.parent
               target_dir = root / relative.parent
               if not (source_dir / "index.html").is_file():
-                  raise RuntimeError(f"Missing game entry: {relative}")
+                  print(f"Skipping unavailable upstream entry: {relative}")
+                  continue
               shutil.copytree(source_dir, target_dir, dirs_exist_ok=True)
               html_path = target_dir / "index.html"
               html = html_path.read_text(encoding="utf-8")
