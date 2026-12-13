@@ -25,7 +25,7 @@ body.mobile-mode .content{max-width:920px}body.mobile-mode .grid{grid-template-c
 /* NOVA GALAXY LAYER */
 body{background:#050611;color:#f7f4ff}
 #nova-stars,#nova-trail{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
-#nova-stars{z-index:-1;opacity:.9}
+#nova-stars{z-index:0;opacity:.9}.shell{position:relative;z-index:1}.viewer{z-index:60}
 #nova-trail{z-index:50;mix-blend-mode:screen}
 body:before{content:"";position:fixed;inset:-20%;z-index:-1;pointer-events:none;background:radial-gradient(ellipse at 18% 28%,#5535a633,transparent 34%),radial-gradient(ellipse at 82% 18%,#235f9d30,transparent 30%),radial-gradient(ellipse at 70% 82%,#8d3d9630,transparent 36%);filter:blur(28px);animation:nebula-drift 24s ease-in-out infinite alternate}
 @keyframes nebula-drift{from{transform:translate3d(-1.5%,0,0) scale(1)}to{transform:translate3d(1.5%,1%,0) scale(1.06)}}
